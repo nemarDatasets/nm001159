@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Villena-Gonzalez, Mario": {
+      "orcid": "0000-0003-2080-8413",
+      "affiliations": [
+        {
+          "name": "UTEM Chile"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17386373",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001159",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001159",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG microstate dynamics reveal trait-like differences in large-scale brain networks between ASMR responders and non-responders",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.38 GB (151 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted EEG dataset of 21 participants (75 recordings, about 6.3 hours) collected to study EEG microstate dynamics in individuals who do and do not experience autonomous sensory meridian response (ASMR). The data support analysis of trait-like differences in large-scale brain networks between ASMR responders and non-responders. It is a BIDS conversion of a Zenodo release, with the signals rewritten as float32 BrainVision files.",
+  "methods_description": "Recordings were made with Brain Products EEG equipment at a 256 Hz sampling rate across several tasks. The original EEGLAB .set files were converted to BrainVision format (float32) using MNE-Python and pybv, preserving signal values and event markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EEG microstates"
+    },
+    {
+      "term": "ASMR"
+    },
+    {
+      "term": "autonomous sensory meridian response"
+    },
+    {
+      "term": "large-scale brain networks"
+    },
+    {
+      "term": "individual differences"
+    }
+  ],
+  "source_hash": "ce8f6ca912d4b6d08fe5be3c05b9ba0b6a396a903438fbd2645a26af6a1ece2f"
+}
