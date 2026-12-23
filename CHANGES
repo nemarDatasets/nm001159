@@ -3,10 +3,10 @@
   - Replaced subject labels with sub-01..sub-20; merged two labels that belonged to one participant (second version of one recording is now acq-alt).
   - Corrected manufacturer to BioSemi ActiveTwo and added reference, filtering and discontinuity information.
   - Added the ethics approval and publication DOI from the associated paper; rewrote README with scope and condition key.
-  - The code/events_code_table.json named in 1.0.2 is not part of this release.
+  - The events code table named in 1.0.2 is not part of this release.
 
 1.0.2	2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 75 entries are "not documented upstream") (enrich_events).
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in an events code table (0 of 75 entries are "not documented upstream") (enrich_events).
 
 1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
