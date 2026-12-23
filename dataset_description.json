@@ -1,20 +1,35 @@
 {
   "Name": "EEG microstate dynamics reveal trait-like differences in large-scale brain networks between ASMR responders and non-responders",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Villena-Gonzalez, Mario"
   ],
   "SourceDatasets": [
     {
+      "URL": "https://zenodo.org/records/17386373",
       "DOI": "10.5281/zenodo.17386373",
-      "URL": "https://zenodo.org/records/17386373"
+      "Version": "17386373"
     }
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/17386373"
+    "https://zenodo.org/records/17386373",
+    "https://doi.org/10.1038/s41598-026-84435-w"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.1.0",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The protocol was approved by the Ethics Committee of Pontificia Universidad Católica de Chile (Protocol No. 190325015)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB preprocessing by the source authors",
+      "Description": "Offline mastoid re-reference, filtering, 1 s epoching, linear detrending, epoch rejection, ICA component removal and channel interpolation; 256 Hz"
+    },
+    {
+      "Name": "MNE-Python and pybv",
+      "Description": "EEGLAB .set rewritten as BrainVision float32"
+    }
+  ]
 }

@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `EEG microstate dynamics re
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 21
+- **Subjects Analyzed**: 20
 - **Recordings Loaded**: 75 / 75
 - **Total Recording Duration**: 6.2922 hours
 - **Sampling Frequencies (Hz)**: 256.0

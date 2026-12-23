@@ -1,0 +1,23 @@
+{
+  "TaskName": "negmctrlse",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": {
+    "Upstream EEGLAB preprocessing": {
+      "Steps": "Band-pass 2-40 Hz (associated paper); per-epoch linear detrending, epoch rejection, ICA component removal and channel interpolation (varies by file)"
+    }
+  },
+  "RecordingDuration": 261.99609375,
+  "RecordingType": "discontinuous",
+  "EEGReference": "Average of the two mastoid electrodes (EXG5, EXG6), applied offline",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "ActiveTwo"
+}
