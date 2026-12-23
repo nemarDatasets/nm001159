@@ -12,7 +12,7 @@ Preprocessed (derivative) EEG, not raw recordings. This deposit converts the Zen
 
 Read from the EEGLAB history of the 75 source files and the associated paper:
 
-- 64 channels in every recording (BioSemi ActiveTwo); the paper reports 2048 Hz acquisition and off-line down-sampling to 1024 Hz, while the deposited files are at 256 Hz.
+- BioSemi ActiveTwo, 64 channels per recording, except `sub-02_task-negmctrlse`, which has 63 channels (`O2` is absent in the source file); the paper reports 2048 Hz acquisition and off-line down-sampling to 1024 Hz, while the deposited files are at 256 Hz.
 - Re-referenced to the mastoid electrodes (EXG5, EXG6); band-pass 2-40 Hz (paper).
 - Cut into 1 s epochs, linearly detrended, with epochs rejected (all files); ICA components removed and channels interpolated in many files.
 - The remaining epochs are stored end to end as one signal, so each recording is **discontinuous** in time. The single `msEpoch` marker at the first sample is carried over from the source.
