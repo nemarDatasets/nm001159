@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG microstate dynamics reveal trait-like differences in large-scale brain networks between ASMR responders and non-responders",
-  "description": "This BIDS-formatted EEG dataset contains 75 recordings from 21 participants (about 6.3 hours of data) collected to study EEG microstate dynamics in individuals who do and do not respond to autonomous sensory meridian response (ASMR). It supports analysis of trait-like differences in large-scale brain networks between ASMR responders and non-responders. The data are a BIDS conversion of a Zenodo release, with the original EEGLAB recordings rewritten as BrainVision float32 files.",
-  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 256 Hz across several tasks. The original EEGLAB .set files were converted to BrainVision format (.vhdr/.vmrk/.eeg, float32) with MNE-Python and pybv, preserving signal values and event markers.",
+  "description": "A BIDS-formatted derivative dataset of preprocessed 64-channel BioSemi EEG from 20 participants (75 recordings, about 6.3 hours), converted from a Zenodo record. The data appear to cover the ASMR non-responder group only. They were collected across four conditions: ASMR Tingle, A Control, S Control and M Control. The data support EEG microstate analysis of trait-like differences in large-scale brain networks between ASMR responders and non-responders.",
+  "methods_description": "64-channel BioSemi ActiveTwo EEG was recorded at 2048 Hz and down-sampled. The source authors re-referenced to the mastoids, band-pass filtered at 2-40 Hz, cut 1 s epochs, linearly detrended them, rejected epochs, removed ICA components and interpolated channels. The deposited files are at 256 Hz. Epochs are concatenated, so each recording is discontinuous. The conversion to BrainVision format used MNE-Python and pybv.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Villena-Gonzalez, Mario": {
       "orcid": "0000-0003-2080-8413",
@@ -33,7 +33,7 @@
       "term": "large-scale brain networks"
     },
     {
-      "term": "individual differences"
+      "term": "derivative dataset"
     }
   ],
   "related_identifiers": [
@@ -50,6 +50,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001159",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41598-026-84435-w",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -71,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ece103071eac19c4586175e99bc92675f37817643465f3bf7778247517ef74f3"
+  "source_hash": "d406075741bc5951c850084cf746b9b380519d9589db19515dd9daae433466f5"
 }
