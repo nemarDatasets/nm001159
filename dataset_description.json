@@ -31,5 +31,6 @@
       "Name": "MNE-Python and pybv",
       "Description": "EEGLAB .set rewritten as BrainVision float32"
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001159"
 }
