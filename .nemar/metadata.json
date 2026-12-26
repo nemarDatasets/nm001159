@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG microstate dynamics reveal trait-like differences in large-scale brain networks between ASMR responders and non-responders",
-  "description": "A BIDS-formatted derivative of preprocessed EEG data from a study of EEG microstate dynamics in ASMR (autonomous sensory meridian response) responders and non-responders. It converts the Zenodo record 17386373 (deposited by Villena-Gonzalez); the associated paper (Alliende et al., Scientific Reports, 2026) has additional authors. It contains 75 recordings from 20 participants, apparently the non-responder group only, across four conditions: ASMR Tingle, A Control, S Control, and M Control (motor control). Recordings are 64-channel BioSemi data, re-referenced to the mastoids, epoched, cleaned, and stored at 256 Hz as discontinuous BrainVision files.",
-  "methods_description": "The source authors recorded 64-channel BioSemi ActiveTwo EEG at 2048 Hz and down-sampled it to 1024 Hz. They re-referenced to the mastoid electrodes, band-pass filtered at 2-40 Hz, cut 1 s epochs, linearly detrended, rejected epochs, removed ICA components, and interpolated channels in EEGLAB. The deposited files are at 256 Hz. The EEGLAB .set files were rewritten as BrainVision float32 with MNE-Python and pybv.",
+  "description": "A BIDS-formatted derivative of preprocessed 64-channel BioSemi EEG from 20 participants, apparently the non-responder group only, in a study of autonomous sensory meridian response (ASMR). Recordings cover four conditions (ASMR tingle, ASMR-audio control, temperature control, and motor control) and total 75 files, about 6.3 h. The data are discontinuous 1 s epochs, re-referenced to the mastoids and cleaned with ICA, and were converted from the original Zenodo release to BrainVision format at 256 Hz.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 channels, 2048 Hz, downsampled to 1024 Hz). The source authors re-referenced to the mastoids, band-pass filtered at 2-40 Hz, cut 1 s epochs, linearly detrended, rejected epochs, removed ICA components and interpolated channels. Remaining epochs were concatenated, and the files were converted from EEGLAB .set to BrainVision float32 at 256 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,19 +21,25 @@
       "term": "EEG"
     },
     {
-      "term": "EEG microstates"
-    },
-    {
       "term": "ASMR"
     },
     {
       "term": "autonomous sensory meridian response"
     },
     {
+      "term": "EEG microstates"
+    },
+    {
+      "term": "microstates"
+    },
+    {
+      "term": "non-responders"
+    },
+    {
       "term": "large-scale brain networks"
     },
     {
-      "term": "trait differences"
+      "term": "derivative dataset"
     }
   ],
   "related_identifiers": [
@@ -64,7 +70,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.38 GB (152 files)"
+    "1.38 GB (76 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0fa2b27ab9ab65ba6bd70f81f108a7e608aceda5b3ee1e1c57ab76fdcd38cf94"
+  "source_hash": "a6b4e37dc547afaa169791e1fd09c6e499a7b930b2a32d82e1c02fde25c9c156"
 }
